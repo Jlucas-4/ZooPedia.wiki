@@ -1,4 +1,3 @@
-# TELAS
 ## Tela inicial
 A tela inicial possui widgets objetivos, com os ElevatedButton "Animais", "Habitats" e "Sobre", cada um direcionando ao conteúdo indicado em seu texto. A página em si, não utiliza de métodos, classes ou atributos.
 Para saber qual widget foi utilizado (números em vermelho) acesse este link: https://github.com/Jlucas-4/ZooPedia/wiki/_new#lista-de-widgets
