@@ -1,1 +1,1 @@
-![Zoopedia](https://github.com/user-attachments/assets/e74dbac3-45f1-4d3f-98af-aa2a66c4fcfe)
+![Zoopedia](https://github.com/user-attachments/assets/e8106e69-5398-42be-a7ee-15bd40c121dd)
